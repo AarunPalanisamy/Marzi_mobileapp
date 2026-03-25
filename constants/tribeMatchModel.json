@@ -1,0 +1,11 @@
+{
+  "male": {
+    "over50": { "min": 5, "max": 150, "bias": -0.03, "roundTo": 1 },
+    "under50": { "min": 60, "max": 150, "bias": 0.02, "roundTo": 1 }
+  },
+  "female": {
+    "over50": { "min": 5, "max": 150, "bias": 0.03, "roundTo": 1 },
+    "under50": { "min": 60, "max": 150, "bias": 0.00, "roundTo": 1 }
+  }
+}
+

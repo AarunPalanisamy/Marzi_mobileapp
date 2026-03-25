@@ -1,0 +1,19 @@
+{
+  "devices": [
+    {
+      "id": "kiosk-1",
+      "name": "Skyline Corporate Park",
+      "deviceLocation": "Building B Lobby",
+      "eventLocation": "Blue Tokai Cafe",
+      "eventDistanceKm": 1.2
+    },
+    {
+      "id": "kiosk-2",
+      "name": "Azure Bay Residency",
+      "deviceLocation": "Gymnasium Entrance",
+      "eventLocation": "The Book Club",
+      "eventDistanceKm": 2.8
+    }
+  ]
+}
+
